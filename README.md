@@ -1,6 +1,6 @@
 # Risk Graph Algorithms
 
-[![](https://github.com/ryankim8/risk/workflows/tests/badge.svg)](https://github.com/ryankim8/risk/actions?query=workflow%3Atests)
+[![](https://github.com/ryankim8/risk_hw/workflows/tests/badge.svg)](https://github.com/ryankim8/risk_hw/actions?query=workflow%3Atests)
 
 Graph algorithms for analyzing the board game Risk. Each territory is a vertex, and two territories share an edge when they are adjacent on the board.
 
